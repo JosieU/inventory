@@ -1,0 +1,9 @@
+node_modules/
+client/node_modules/
+server/inventory.db
+.env
+.DS_Store
+dist/
+build/
+*.log
+client/dist/
